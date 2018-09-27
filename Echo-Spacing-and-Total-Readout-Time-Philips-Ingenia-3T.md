@@ -29,6 +29,8 @@ Philips already takes acceleration into account for the Echo Train Length. [In f
 
 `Total readout time = (reconstructed number of phase-encoding lines - 1) * effective echo spacing`
 
+`Total readout time (FSL) = (MatrixSizePhase - 1) * EffectiveEchoSpacing`
+
 `Total Readout Time (SPM) = 1/(BandwidthPerPixelPhaseEncode)`
 
 [Comments by Chris](https://groups.google.com/forum/#!topic/7t_trt/fDR35kgU4mU)
