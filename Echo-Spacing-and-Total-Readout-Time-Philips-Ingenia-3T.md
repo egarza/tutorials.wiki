@@ -10,11 +10,11 @@ The echo spacing can be calculated from a formula using the water-fat shift per 
  
  
 *where*
-echo train length (etl) = EPI factor + 1
-water-fat-shift (Hz) = fieldstrength (T) * water-fat difference (ppm) * resonance frequency (MHz/T)
-water-fat difference (ppm) = 3.35 [2]
-resonance frequency (MHz/T) = 42.576  (for 1H; see Bernstein pg. 960)
-Here is a Matlab script to calculate the echo spacing (in milliseconds): calc_echo_spacing_philips_mod.m (zipped).
+* echo train length (etl) = EPI factor + 1
+* water-fat-shift (Hz) = fieldstrength (T) * water-fat difference (ppm) * resonance frequency (MHz/T)
+* water-fat difference (ppm) = 3.35 [2]
+* resonance frequency (MHz/T) = 42.576  (for 1H; see Bernstein pg. 960)
+* Here is a Matlab script to calculate the echo spacing (in milliseconds): calc_echo_spacing_philips_mod.m (zipped).
  
 # Echo spacing and acceleration
  
