@@ -33,7 +33,7 @@ Philips already takes acceleration into account for the Echo Train Length. [In f
 
 [Comments by Chris](https://groups.google.com/forum/#!topic/7t_trt/fDR35kgU4mU)
 
-References
+**References**
 
 [1] For Siemens scanners, the fieldmap sequence is gre_field_mapping. This sequence acquires two similar T2 images with different echo times. Magnitude and phase images are reconstructed (usually one only receives the magnitude data). Since the two phase images are subtracted from each other, the result is two magnitude and one so-called 'differential phase map'. After unwrapping (removing jumps of 2 pi) and rescaling to Hertz, this differential phase map is used to calculate the shift for each pixel.
 
