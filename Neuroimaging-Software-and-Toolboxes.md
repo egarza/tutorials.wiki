@@ -19,6 +19,7 @@
 * [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki) (human & murine)
 * [AFNI](https://afni.nimh.nih.gov/) (human & murine)
 * [ANTs](http://stnava.github.io/ANTs/) (human & murine)
+* [CONN](https://web.conn-toolbox.org/)
 
 ## Diffusion
 * [MRtrix](http://www.mrtrix.org/) (human & murine)
