@@ -14,5 +14,20 @@
 * [RMINC](https://github.com/Mouse-Imaging-Centre/RMINC) (human and murine)
 
 
-# Functional (BOLD)
-## Human
+## Functional (BOLD) and Connectivity
+* [SPM](https://www.fil.ion.ucl.ac.uk/spm/) (human)
+* [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki) (human & murine)
+* [AFNI] (https://afni.nimh.nih.gov/) (human & murine)
+* [ANTs](http://stnava.github.io/ANTs/) (human & murine)
+
+## Diffusion
+* [MRtrix](http://www.mrtrix.org/) (human & murine)
+* [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki) (human & murine)
+
+## Graph Theory
+* [GraphVar](https://www.nitrc.org/projects/graphvar/)
+* [Brain Connectivity Toolbox](https://sites.google.com/site/bctnet/)
+
+## Machine Learning
+* [GraphVar](https://www.nitrc.org/projects/graphvar/)
+
