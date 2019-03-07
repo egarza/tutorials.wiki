@@ -17,7 +17,7 @@
 ## Functional (BOLD) and Connectivity
 * [SPM](https://www.fil.ion.ucl.ac.uk/spm/) (human)
 * [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki) (human & murine)
-* [AFNI] (https://afni.nimh.nih.gov/) (human & murine)
+* [AFNI](https://afni.nimh.nih.gov/) (human & murine)
 * [ANTs](http://stnava.github.io/ANTs/) (human & murine)
 
 ## Diffusion
