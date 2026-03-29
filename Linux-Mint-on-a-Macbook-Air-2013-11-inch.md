@@ -21,4 +21,16 @@ Inside, go to `Adminitration>Boot Repair`and run the Standard repair. It should 
 
 After the repair, reboot. It will say Ubuntu in the Bootloader, no matter. And then it won't boot again, it will go to BusyBox with another error. 
 
-To fix this last part, we need to make sure it recognizes the hard drive, and the only way to do it is turning off Intel Virtualization. For this, once you are in the boot loader and it says `Ubuntu`, click `e` for emacs and add  `intel_iommu=off`
+To fix this last part, we need to make sure it recognizes the hard drive, and the only way to do it is turning off Intel Virtualization. For this, once you are in the boot loader and it says `Ubuntu`, click `e` for emacs and add  `intel_iommu=off` in the line where it says `linux` at the end after it says `quite` and `splash`. Then click F10 again. It will boot fine, but we need to make a permanent change to Grub.
+
+## Edit Grub
+
+Once it boots correctly, go to the terminal and `sudo nano /etc/default/grub`. Add the line `intel_iommu=off` on the `GRUB_CMDLINE_LINUX_DEFAULT` line, inside the quotes and right after `quite splash`. 
+
+Save the file with `nano` and finally update Grub
+
+`sudo update-grub`
+
+After that, boot again and it should now boot normally.
+
+Enjoy!
