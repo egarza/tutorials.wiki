@@ -17,6 +17,8 @@ When I tried to boot after instalation, it went right to BusyBox, telling me som
 
 So I again booted using the Live Linux Mint USB, and make sure to use the intel fix again otherwise it won't work. 
 
+We need WiFi for this and you will notice it doesn't have. If you have ethernet, you can use it. What I did was to use `Device Manager` and install the `Broadcomm Drivers`. After that, connected to my WiFi.
+
 Inside, go to `Adminitration>Boot Repair`and run the Standard repair. It should appear, otherwise, it means it didn't find the harddrive again. 
 
 After the repair, reboot. It will say Ubuntu in the Bootloader, no matter. And then it won't boot again, it will go to BusyBox with another error. 
@@ -25,7 +27,7 @@ To fix this last part, we need to make sure it recognizes the hard drive, and th
 
 ## Edit Grub
 
-Once it boots correctly, go to the terminal and `sudo nano /etc/default/grub`. Add the line `intel_iommu=off` on the `GRUB_CMDLINE_LINUX_DEFAULT` line, inside the quotes and right after `quite splash`. 
+Once it boots correctly, install WiFi again as before, because we only did it in the live USB. Then go to the terminal and `sudo nano /etc/default/grub`. Add the line `intel_iommu=off` on the `GRUB_CMDLINE_LINUX_DEFAULT` line, inside the quotes and right after `quite splash`. 
 
 Save the file with `nano` and finally update Grub
 
