@@ -58,7 +58,8 @@ dpkg: error processing package linux-headers-6.17.0-14-generic (--configure):
 rocess returned error exit status 11
 Setting up linux-headers-6.17.0-19-generic (6.17.0-19.19~24.04.2) ...
 /etc/kernel/header_postinst.d/dkms:
- * dkms: running auto installation service for kernel 6.17.0-19-generic```
+ * dkms: running auto installation service for kernel 6.17.0-19-generic
+```
 
 It seems the broadcom drivers for MacBook Air were not up to date and wouldn't automatically update.
 
