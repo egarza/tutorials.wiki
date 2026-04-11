@@ -36,3 +36,41 @@ Save the file with `nano` and finally update Grub
 After that, boot again and it should now boot normally.
 
 Enjoy!
+
+## Problems
+
+Ran into a similar problem to this
+
+```
+Building module:
+Cleaning build area...
+make -j8 KERNELRELEASE=6.17.0-14-generic KVER=6.17.0-14-generic...(bad exit stat
+us: 2)
+Error! Bad return status for module build on kernel: 6.17.0-14-generic (x86_64)
+Consult /var/lib/dkms/broadcom-sta/6.30.223.271/build/make.log for more informat
+ion.
+dkms autoinstall on 6.17.0-14-generic/x86_64 failed for broadcom-sta(10)
+Error! One or more modules failed to install during autoinstall.
+Refer to previous errors for more information.
+ * dkms: autoinstall for kernel 6.17.0-14-generic
+   ...fail!
+run-parts: /etc/kernel/header_postinst.d/dkms exited with return code 11
+dpkg: error processing package linux-headers-6.17.0-14-generic (--configure):
+ installed linux-headers-6.17.0-14-generic package post-installation script subp
+rocess returned error exit status 11
+Setting up linux-headers-6.17.0-19-generic (6.17.0-19.19~24.04.2) ...
+/etc/kernel/header_postinst.d/dkms:
+ * dkms: running auto installation service for kernel 6.17.0-19-generic```
+
+It seems the broadcom drivers for MacBook Air were not updated and wouldn't automatically update.
+
+I found the solution here: [Solution](https://forums.linuxmint.com/viewtopic.php?t=465649)
+
+Which was just to download the newest codecs, then install.
+
+```
+wget https://archive.ubuntu.com/ubuntu/pool/restricted/b/broadcom-sta/broadcom-sta-dkms_6.30.223.271-23ubuntu1.2_all.deb
+sudo apt install ./broadcom-sta-dkms_6.30.223.271-23ubuntu1.2_all.deb
+```
+
+This solved all my issues.
